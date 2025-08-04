@@ -47,7 +47,11 @@ header{
 .navbar  .links{
     display: flex;
     gap: 45px;
-    margin-right: 530px;
+    margin-right: 480px;
+}
+
+.navbar  .links li{
+    display: flex;
 }
 
 .navbar  .links a{
@@ -55,12 +59,25 @@ header{
 }
 
 .navbar  .links a:hover{
-    color: hsl(0, 0%, 8%);
+    color: #000;
 }
+
+.navbar  .links a:hover #pic{
+    color: #000;
+}
+
 
 .navbar .auth-links{
     display: flex;
     gap: 30px;
+}
+
+.navbar .auth-links a{
+    transition: 0.5s ease;
+}
+
+.navbar .auth-links a:hover{
+    color: #000;
 }
 
 #regis{
